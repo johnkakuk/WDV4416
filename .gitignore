@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.next/
+logfile
+*.log
+.env
+.git-backup/
+.git.backup/
