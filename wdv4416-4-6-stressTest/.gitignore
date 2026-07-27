@@ -1,0 +1,16 @@
+logfile
+
+node_modules/
+
+.DS_Store
+
+# Local runtime data and generated stress-test artifacts
+results/*.csv
+results/*.jtl
+results/*.log
+results/*.out
+reports/
+report/
+results.jtl
+jmeter*.log
+*.zip
